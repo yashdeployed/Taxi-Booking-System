@@ -1,4 +1,4 @@
-=======================================================
+==========================================================================
 
 ## RouteX  ##
 This is a Taxi Booking System - named RouteX
@@ -21,3 +21,6 @@ which works on and is built entirely with;
 -> Run the seed_admin.py file once after saving the SQL file,
 -> Run the main.py file to run the app and open the GUI,
 -> You can then login, register and explore.
+
+
+=================================================================================
